@@ -1,0 +1,25 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      # <app-id>_<service>_1
+      APP_HOST: zoektkamer-stats_server_1
+      APP_PORT: 8921
+      # Uploads (wekelijkse taak) en AI-observaties (maandelijkse taak) vanaf de Mac gaan buiten de Umbrel-login om;
+      # de app eist op die paden altijd het token.
+      PROXY_AUTH_WHITELIST: "/api/imports*,/api/automation*,/api/health"
+
+  server:
+    # Na elke release: vervang door het digest uit de GitHub Actions-samenvatting (image@sha256:...)
+    image: ghcr.io/passyp/zoektkamer-stats:0.1.0@sha256:2e63df3ac2a8193f57d1ea28b04a5abb8c87c10c8a87c179d00b64a6326e5e75
+    user: "1000:1000"
+    init: true
+    restart: on-failure
+    stop_grace_period: 30s
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      ZK_DATA_DIR: /data
+      ZK_IMPORT_TOKEN: ${APP_PASSWORD}
+      ZK_TRUST_PROXY_AUTH: "1"

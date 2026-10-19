@@ -1,0 +1,30 @@
+manifestVersion: 1
+id: zoektkamer-stats
+name: ZoektKamer Stats
+tagline: Analytics en moderatie voor de ZoektKamer Facebook-groepen
+icon: https://raw.githubusercontent.com/PassyP/zoektkamer-umbrel-store/main/zoektkamer-stats/icon.svg
+category: social
+version: "0.1.0"
+port: 8921
+description: >-
+  Dashboard voor de 14 Facebook-groepen "Zoekt kamer in <stad>": KPI's en trends per groep,
+  vergelijkingen tussen groepen en periodes, een Europafilter en een moderatie-werklijst van
+  leden die herhaaldelijk verschillende kamers aanbieden of promoten.
+
+
+  Data komt uit de exports van Facebook Groepsinzichten. Upload ze op de Data-pagina, of laat
+  de wekelijkse Claude-taak op de Mac ze automatisch uploaden (gebruik het wachtwoord hieronder
+  als importtoken).
+developer: ZoektKamer
+website: https://github.com/PassyP/zoektkamer-stats
+submitter: ZoektKamer
+submission: https://github.com/PassyP/zoektkamer-umbrel-store
+repo: https://github.com/PassyP/zoektkamer-stats
+support: https://github.com/PassyP/zoektkamer-stats/issues
+gallery: []
+releaseNotes: >-
+  Eerste versie.
+dependencies: []
+path: ""
+defaultUsername: ""
+deterministicPassword: true
