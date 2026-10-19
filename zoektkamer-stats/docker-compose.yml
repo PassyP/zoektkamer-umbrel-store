@@ -12,8 +12,7 @@ services:
 
   server:
     # Na elke release: vervang door het digest uit de GitHub Actions-samenvatting (image@sha256:...)
-    image: ghcr.io/passyp/zoektkamer-stats:0.1.0@sha256:2e63df3ac2a8193f57d1ea28b04a5abb8c87c10c8a87c179d00b64a6326e5e75
-    user: "1000:1000"
+    image: ghcr.io/passyp/zoektkamer-stats:0.1.1@sha256:7be8059f690b15c0afb36d0eabe3cd0b6f37993d3338bd24c7802e19b79032d8
     init: true
     restart: on-failure
     stop_grace_period: 30s
