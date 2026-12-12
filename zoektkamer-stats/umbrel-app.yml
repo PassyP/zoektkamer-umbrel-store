@@ -4,7 +4,7 @@ name: ZoektKamer Stats
 tagline: Analytics en moderatie voor de ZoektKamer Facebook-groepen
 icon: https://raw.githubusercontent.com/PassyP/zoektkamer-umbrel-store/main/zoektkamer-stats/icon.svg
 category: social
-version: "0.1.1"
+version: "0.1.2"
 port: 8921
 description: >-
   Dashboard voor de 14 Facebook-groepen "Zoekt kamer in <stad>": KPI's en trends per groep,
@@ -23,8 +23,9 @@ repo: https://github.com/PassyP/zoektkamer-stats
 support: https://github.com/PassyP/zoektkamer-stats/issues
 gallery: []
 releaseNotes: >-
-  Herstelt het starten op Umbrel: de app zet de datamap nu zelf op de juiste eigenaar. Nieuw: wekelijkse
-  scan op niet-gerelateerde berichten met een tab om af te vinken.
+  Nieuw: tab Logboek op Moderatie. Daar zie je alles wat de dagelijkse taak automatisch verwijderde of
+  blokkeerde, met tekst, foto's en profiel. Filteren op categorie, wissen per selectie of alles, automatisch
+  wissen na 61 dagen, en markeren wat onterecht verwijderd is zodat de scan ervan leert.
 dependencies: []
 path: ""
 defaultUsername: ""
